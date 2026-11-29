@@ -1,0 +1,5 @@
+Timestamp,Model,Input Tokens,Output Tokens,Estimated Cost (USD)
+2026-11-29T10:38:17.653094+00:00,openai/gpt-oss-20b,14,15,5.55e-06
+2026-11-29T10:38:31.579326+00:00,openai/gpt-oss-20b,34,6,4.35e-06
+2026-11-29T10:40:24.026624+00:00,openai/gpt-oss-20b,14,15,5.55e-06
+2026-11-29T10:40:29.475715+00:00,openai/gpt-oss-20b,35,6,4.425e-06
