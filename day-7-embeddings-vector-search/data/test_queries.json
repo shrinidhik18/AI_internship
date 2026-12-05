@@ -1,0 +1,43 @@
+
+[
+  {
+    "query": "I forgot my login password and cannot access the portal",
+    "expected_id": 1
+  },
+  {
+    "query": "I need proof that I paid my tuition fees",
+    "expected_id": 2
+  },
+  {
+    "query": "How much of my classes have I attended?",
+    "expected_id": 4
+  },
+  {
+    "query": "My student identity card has gone missing",
+    "expected_id": 5
+  },
+  {
+    "query": "Where can I get my exam hall ticket?",
+    "expected_id": 8
+  },
+  {
+    "query": "I want to challenge my exam marks",
+    "expected_id": 10
+  },
+  {
+    "query": "The campus wireless internet won't connect",
+    "expected_id": 21
+  },
+  {
+    "query": "I am looking for a company internship",
+    "expected_id": 26
+  },
+  {
+    "query": "I need to extend the due date for a library book",
+    "expected_id": 33
+  },
+  {
+    "query": "The hostel room tap is leaking and needs repair",
+    "expected_id": 40
+  }
+]

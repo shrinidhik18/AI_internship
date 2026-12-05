@@ -1,0 +1,17 @@
+
+# Local Qdrant database
+qdrant_db/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Test cache
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
