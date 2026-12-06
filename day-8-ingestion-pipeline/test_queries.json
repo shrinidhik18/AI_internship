@@ -1,0 +1,43 @@
+
+[
+    {
+        "question": "How can a student reset their password?",
+        "expected_keyword": "IT Help Desk"
+    },
+    {
+        "question": "How is student identity verified?",
+        "expected_keyword": "campus card"
+    },
+    {
+        "question": "How many books can an undergraduate borrow?",
+        "expected_keyword": "4"
+    },
+    {
+        "question": "How long can postgraduate students borrow books?",
+        "expected_keyword": "21 days"
+    },
+    {
+        "question": "How long are reserved library items held?",
+        "expected_keyword": "two working days"
+    },
+    {
+        "question": "What should users do with damaged library items?",
+        "expected_keyword": "inspection"
+    },
+    {
+        "question": "What is the response time for a broken hostel door lock?",
+        "expected_keyword": "4 hours"
+    },
+    {
+        "question": "What should residents do during a fire alarm?",
+        "expected_keyword": "nearest safe exit"
+    },
+    {
+        "question": "How should visitors enter the hostel?",
+        "expected_keyword": "register"
+    },
+    {
+        "question": "What should a resident do if they lose their hostel key?",
+        "expected_keyword": "Notify hostel office"
+    }
+]
