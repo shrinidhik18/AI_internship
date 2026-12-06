@@ -1,0 +1,74 @@
+[
+    {
+        "text": "Student Services Policy Manual\nVersion 1.0 | Effective 1 January 2026 | Student Affairs\n1. Purpose and Scope\nThis manual describes student-facing procedures at a fictional institution. It covers identity verification, service\nrequests, response targets, escalation, and privacy.\nThe policy applies to enrolled students, service-desk staff, department coordinators, and authorised administrators.\nRequest category Examples Responsible team Target response\nAccount access Password reset, login issue IT",
+        "source": "manual1_student_services_policy.pdf",
+        "page": 1,
+        "chunk_id": 0
+    },
+    {
+        "text": "est category Examples Responsible team Target response\nAccount access Password reset, login issue IT Help Desk 1 working day\nAcademic records Transcript, attendance query Academic Office 3 working days\nFacilities Classroom equipment issue Campus Operations 2 working days\n2. Identity Verification\nBefore changing account details or releasing a confidential record, staff must verify identity using an approved\ncampus card or authenticated student portal.\nEmail requests for non-sensitive services mus",
+        "source": "manual1_student_services_policy.pdf",
+        "page": 1,
+        "chunk_id": 1
+    },
+    {
+        "text": " approved\ncampus card or authenticated student portal.\nEmail requests for non-sensitive services must come from the registered institutional email address.\nMethod Acceptable use Additional check\nCampus identity card In-person requests Match photo and student number\nStudent portal Online requests Authenticated session\nInstitution email Routine enquiries Confirm sender address\n3. Escalation and Privacy\nIf a request misses its response target, the student may ask the department coordinator to revie",
+        "source": "manual1_student_services_policy.pdf",
+        "page": 1,
+        "chunk_id": 2
+    },
+    {
+        "text": "acy\nIf a request misses its response target, the student may ask the department coordinator to review it. Appeals\nshould be submitted within five working days.\nService records must be stored only in approved systems. Staff should collect only the information needed to\nresolve a request.\nSample document for PDF ingestion practice Page 1",
+        "source": "manual1_student_services_policy.pdf",
+        "page": 1,
+        "chunk_id": 3
+    },
+    {
+        "text": "Library Operations and Borrowing Manual\nVersion 2.1 | Effective 15 February 2026 | Library Services\n1. Library Access\nRegistered students and employees may use the library. Visitors must sign the register and present approved\nidentification.\n2. Borrowing Limits\nBorrowing privileges depend on membership category. Reference-only items must remain inside the library.\nHigh-demand materials may have shorter loan periods.\nMembership Maximum items Loan period Renewals\nUndergraduate 4 14 days 1\nPostgrad",
+        "source": "manual2_library_operations_manual.pdf",
+        "page": 1,
+        "chunk_id": 0
+    },
+    {
+        "text": "orter loan periods.\nMembership Maximum items Loan period Renewals\nUndergraduate 4 14 days 1\nPostgraduate 6 21 days 1\nFaculty 10 30 days 2\nVisiting reader 2 7 days 0\n3. Renewal and Reservation\nLoans may be renewed through the portal or circulation desk unless another user has reserved the item or the\naccount has a restriction. Reserved items are held for two working days.\n4. Overdue and Damaged Items\nUsers should return items by the due date. Lost or damaged items must be reported promptly to the",
+        "source": "manual2_library_operations_manual.pdf",
+        "page": 1,
+        "chunk_id": 1
+    },
+    {
+        "text": "ms\nUsers should return items by the due date. Lost or damaged items must be reported promptly to the circulation\ndesk.\nIssue Required action Report to\nOverdue item Return or contact staff Circulation desk\nLost item Submit lost-item declaration Library administration\nDamaged item Present item for inspection Circulation desk\n5. Quiet Study\nUsers must keep noise low in quiet zones, use food only in designated areas, and leave shared study spaces\nclean.\nSample document for PDF ingestion practice Pag",
+        "source": "manual2_library_operations_manual.pdf",
+        "page": 1,
+        "chunk_id": 2
+    },
+    {
+        "text": "esignated areas, and leave shared study spaces\nclean.\nSample document for PDF ingestion practice Page 1",
+        "source": "manual2_library_operations_manual.pdf",
+        "page": 1,
+        "chunk_id": 3
+    },
+    {
+        "text": "Hostel Safety and Maintenance Policy\nVersion 1.3 | Effective 1 March 2026 | Residential Services\n1. Resident Responsibilities\nResidents must follow posted safety instructions, keep shared areas clear, and report unsafe conditions promptly.\nEmergencies must be reported immediately to hostel staff or local emergency services.\n2. Maintenance Requests\nA request should identify the room or facility, describe the issue, state when it began, and indicate whether there is\nan immediate safety concern. St",
+        "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+        "page": 1,
+        "chunk_id": 0
+    },
+    {
+        "text": "scribe the issue, state when it began, and indicate whether there is\nan immediate safety concern. Staff record the priority and action taken.\nPriority Example Initial response target\nEmergency Smoke, exposed wiring, major leak Immediately\nHigh Broken door lock, no running water Within 4 hours\nNormal Minor plumbing issue Within 2 working days\nLow Cosmetic paint damage Within 5 working days\n3. Fire and Evacuation\nKeep corridors, stairways, and fire exits clear. When an alarm sounds, leave by the n",
+        "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+        "page": 1,
+        "chunk_id": 1
+    },
+    {
+        "text": "and Evacuation\nKeep corridors, stairways, and fire exits clear. When an alarm sounds, leave by the nearest safe exit and proceed\nto the assembly point. Do not use lifts during a fire evacuation.\n4. Visitors and Access\nVisitors must register at the hostel entrance and comply with visiting hours. Residents must not share keys or\naccess cards. Lost keys must be reported promptly.\nSituation Resident action Staff action\nVisitor entry Provide details and meet guest Record entry and exit\nLost key Notif",
+        "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+        "page": 1,
+        "chunk_id": 2
+    },
+    {
+        "text": "ction Staff action\nVisitor entry Provide details and meet guest Record entry and exit\nLost key Notify hostel office Review access and arrange replacement\n5. Shared Facilities\nLeave kitchens, washrooms, laundry rooms, and common rooms clean after use. Place waste in labelled bins and\nfollow posted appliance rules.\nSample document for PDF ingestion practice Page 1",
+        "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+        "page": 1,
+        "chunk_id": 3
+    }
+]
