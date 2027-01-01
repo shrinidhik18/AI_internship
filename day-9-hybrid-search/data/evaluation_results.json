@@ -1,0 +1,22 @@
+{
+    "BM25": {
+        "hits": 6,
+        "total": 10,
+        "hit_rate": 60.0
+    },
+    "Dense": {
+        "hits": 9,
+        "total": 10,
+        "hit_rate": 90.0
+    },
+    "Hybrid": {
+        "hits": 7,
+        "total": 10,
+        "hit_rate": 70.0
+    },
+    "Hybrid + Reranker": {
+        "hits": 10,
+        "total": 10,
+        "hit_rate": 100.0
+    }
+}
