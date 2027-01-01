@@ -1,0 +1,1652 @@
+[
+    {
+        "query": "identity verification for student requests",
+        "candidates": [
+            {
+                "score": 7.668299960126093,
+                "text": "Before changing account details or releasing a confidential record, staff must verify identity using an approved\ncampus card or authenticated student portal.\nEmail requests for non-sensitive services must come from the registered institutional email address.\nMethod Acceptable use Additional check\nCampus identity card In-person requests Match photo and student number\nStudent portal Online requests Authenticated session\nInstitution email Routine enquiries Confirm sender address",
+                "section": "2. Identity Verification",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03278688524590164,
+                "bm25_rank": 1,
+                "dense_rank": 1
+            },
+            {
+                "score": 4.2470766434093346,
+                "text": "This manual describes student-facing procedures at a fictional institution. It covers identity verification, service\nrequests, response targets, escalation, and privacy.\nThe policy applies to enrolled students, service-desk staff, department coordinators, and authorised administrators.\nRequest category Examples Responsible team Target response\nAccount access Password reset, login issue IT Help Desk 1 working day\nAcademic records Transcript, attendance query Academic Office 3 working days\nFacilities Classroom equipment issue Campus Operations 2 working days",
+                "section": "1. Purpose and Scope",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.031754032258064516,
+                "bm25_rank": 2,
+                "dense_rank": 4
+            },
+            {
+                "score": 1.2841903481418413,
+                "text": "If a request misses its response target, the student may ask the department coordinator to review it. Appeals\nshould be submitted within five working days.\nService records must be stored only in approved systems. Staff should collect only the information needed to\nresolve a request.\nSample document for PDF ingestion practice Page 1",
+                "section": "3. Escalation and Privacy",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03149801587301587,
+                "bm25_rank": 4,
+                "dense_rank": 3
+            },
+            {
+                "score": 1.8541155878018305,
+                "text": "Student Services Policy Manual\nVersion 1.0 | Effective 1 January 2026 | Student Affairs",
+                "section": "Introduction",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.031024531024531024,
+                "bm25_rank": 3,
+                "dense_rank": 6
+            },
+            {
+                "score": 0.0,
+                "text": "Registered students and employees may use the library. Visitors must sign the register and present approved\nidentification.",
+                "section": "1. Library Access",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.03021353930031804,
+                "bm25_rank": 11,
+                "dense_rank": 2
+            },
+            {
+                "score": 1.0135342430634702,
+                "text": "A request should identify the room or facility, describe the issue, state when it began, and indicate whether there is\nan immediate safety concern. Staff record the priority and action taken.\nPriority Example Initial response target\nEmergency Smoke, exposed wiring, major leak Immediately\nHigh Broken door lock, no running water Within 4 hours\nNormal Minor plumbing issue Within 2 working days\nLow Cosmetic paint damage Within 5 working days",
+                "section": "2. Maintenance Requests",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029273504273504274,
+                "bm25_rank": 5,
+                "dense_rank": 12
+            },
+            {
+                "score": 0.5408810958809741,
+                "text": "Users must keep noise low in quiet zones, use food only in designated areas, and leave shared study spaces\nclean.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Quiet Study",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.029236022193768675,
+                "bm25_rank": 6,
+                "dense_rank": 11
+            },
+            {
+                "score": 0.5156198041249178,
+                "text": "Loans may be renewed through the portal or circulation desk unless another user has reserved the item or the\naccount has a restriction. Reserved items are held for two working days.",
+                "section": "3. Renewal and Reservation",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.028991596638655463,
+                "bm25_rank": 8,
+                "dense_rank": 10
+            },
+            {
+                "score": 0.0,
+                "text": "Visitors must register at the hostel entrance and comply with visiting hours. Residents must not share keys or\naccess cards. Lost keys must be reported promptly.\nSituation Resident action Staff action\nVisitor entry Provide details and meet guest Record entry and exit\nLost key Notify hostel office Review access and arrange replacement",
+                "section": "4. Visitors and Access",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02854251012145749,
+                "bm25_rank": 16,
+                "dense_rank": 5
+            },
+            {
+                "score": 0.0,
+                "text": "Residents must follow posted safety instructions, keep shared areas clear, and report unsafe conditions promptly.\nEmergencies must be reported immediately to hostel staff or local emergency services.",
+                "section": "1. Resident Responsibilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.028438886647841874,
+                "bm25_rank": 14,
+                "dense_rank": 7
+            },
+            {
+                "score": 0.0,
+                "text": "Hostel Safety and Maintenance Policy\nVersion 1.3 | Effective 1 March 2026 | Residential Services",
+                "section": "Introduction",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.028404512489927477,
+                "bm25_rank": 13,
+                "dense_rank": 8
+            },
+            {
+                "score": 0.0,
+                "text": "Borrowing privileges depend on membership category. Reference-only items must remain inside the library.\nHigh-demand materials may have shorter loan periods.\nMembership Maximum items Loan period Renewals\nUndergraduate 4 14 days 1\nPostgraduate 6 21 days 1\nFaculty 10 30 days 2\nVisiting reader 2 7 days 0",
+                "section": "2. Borrowing Limits",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.028381642512077296,
+                "bm25_rank": 12,
+                "dense_rank": 9
+            },
+            {
+                "score": 0.5343365300623991,
+                "text": "Leave kitchens, washrooms, laundry rooms, and common rooms clean after use. Place waste in labelled bins and\nfollow posted appliance rules.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Shared Facilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.028258706467661692,
+                "bm25_rank": 7,
+                "dense_rank": 15
+            },
+            {
+                "score": 0.42200139652748103,
+                "text": "Users should return items by the due date. Lost or damaged items must be reported promptly to the circulation\ndesk.\nIssue Required action Report to\nOverdue item Return or contact staff Circulation desk\nLost item Submit lost-item declaration Library administration\nDamaged item Present item for inspection Circulation desk",
+                "section": "4. Overdue and Damaged Items",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.02819138376017471,
+                "bm25_rank": 9,
+                "dense_rank": 13
+            },
+            {
+                "score": 0.0,
+                "text": "Library Operations and Borrowing Manual\nVersion 2.1 | Effective 15 February 2026 | Library Services",
+                "section": "Introduction",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.027799227799227798,
+                "bm25_rank": 10,
+                "dense_rank": 14
+            },
+            {
+                "score": 0.0,
+                "text": "Keep corridors, stairways, and fire exits clear. When an alarm sounds, leave by the nearest safe exit and proceed\nto the assembly point. Do not use lifts during a fire evacuation.",
+                "section": "3. Fire and Evacuation",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02649122807017544,
+                "bm25_rank": 15,
+                "dense_rank": 16
+            }
+        ]
+    },
+    {
+        "query": "student identity verification எப்படி செய்வது?",
+        "candidates": [
+            {
+                "score": 5.356972736519535,
+                "text": "Before changing account details or releasing a confidential record, staff must verify identity using an approved\ncampus card or authenticated student portal.\nEmail requests for non-sensitive services must come from the registered institutional email address.\nMethod Acceptable use Additional check\nCampus identity card In-person requests Match photo and student number\nStudent portal Online requests Authenticated session\nInstitution email Routine enquiries Confirm sender address",
+                "section": "2. Identity Verification",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03278688524590164,
+                "bm25_rank": 1,
+                "dense_rank": 1
+            },
+            {
+                "score": 3.2732434315740724,
+                "text": "This manual describes student-facing procedures at a fictional institution. It covers identity verification, service\nrequests, response targets, escalation, and privacy.\nThe policy applies to enrolled students, service-desk staff, department coordinators, and authorised administrators.\nRequest category Examples Responsible team Target response\nAccount access Password reset, login issue IT Help Desk 1 working day\nAcademic records Transcript, attendance query Academic Office 3 working days\nFacilities Classroom equipment issue Campus Operations 2 working days",
+                "section": "1. Purpose and Scope",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03200204813108039,
+                "bm25_rank": 2,
+                "dense_rank": 3
+            },
+            {
+                "score": 0.0,
+                "text": "Registered students and employees may use the library. Visitors must sign the register and present approved\nidentification.",
+                "section": "1. Library Access",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.03128054740957967,
+                "bm25_rank": 6,
+                "dense_rank": 2
+            },
+            {
+                "score": 1.8541155878018305,
+                "text": "Student Services Policy Manual\nVersion 1.0 | Effective 1 January 2026 | Student Affairs",
+                "section": "Introduction",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03125763125763126,
+                "bm25_rank": 3,
+                "dense_rank": 5
+            },
+            {
+                "score": 0.8739497801608975,
+                "text": "If a request misses its response target, the student may ask the department coordinator to review it. Appeals\nshould be submitted within five working days.\nService records must be stored only in approved systems. Staff should collect only the information needed to\nresolve a request.\nSample document for PDF ingestion practice Page 1",
+                "section": "3. Escalation and Privacy",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03125,
+                "bm25_rank": 4,
+                "dense_rank": 4
+            },
+            {
+                "score": 0.0,
+                "text": "Borrowing privileges depend on membership category. Reference-only items must remain inside the library.\nHigh-demand materials may have shorter loan periods.\nMembership Maximum items Loan period Renewals\nUndergraduate 4 14 days 1\nPostgraduate 6 21 days 1\nFaculty 10 30 days 2\nVisiting reader 2 7 days 0",
+                "section": "2. Borrowing Limits",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.029211087420042643,
+                "bm25_rank": 7,
+                "dense_rank": 10
+            },
+            {
+                "score": 0.0,
+                "text": "Users must keep noise low in quiet zones, use food only in designated areas, and leave shared study spaces\nclean.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Quiet Study",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.029211087420042643,
+                "bm25_rank": 10,
+                "dense_rank": 7
+            },
+            {
+                "score": 0.0,
+                "text": "Loans may be renewed through the portal or circulation desk unless another user has reserved the item or the\naccount has a restriction. Reserved items are held for two working days.",
+                "section": "3. Renewal and Reservation",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.028790389395194696,
+                "bm25_rank": 8,
+                "dense_rank": 11
+            },
+            {
+                "score": 0.0,
+                "text": "Library Operations and Borrowing Manual\nVersion 2.1 | Effective 15 February 2026 | Library Services",
+                "section": "Introduction",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.02871794871794872,
+                "bm25_rank": 5,
+                "dense_rank": 15
+            },
+            {
+                "score": 0.0,
+                "text": "Residents must follow posted safety instructions, keep shared areas clear, and report unsafe conditions promptly.\nEmergencies must be reported immediately to hostel staff or local emergency services.",
+                "section": "1. Resident Responsibilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.028594771241830064,
+                "bm25_rank": 12,
+                "dense_rank": 8
+            },
+            {
+                "score": 0.0,
+                "text": "Hostel Safety and Maintenance Policy\nVersion 1.3 | Effective 1 March 2026 | Residential Services",
+                "section": "Introduction",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.028577260665441927,
+                "bm25_rank": 11,
+                "dense_rank": 9
+            },
+            {
+                "score": 0.0,
+                "text": "Visitors must register at the hostel entrance and comply with visiting hours. Residents must not share keys or\naccess cards. Lost keys must be reported promptly.\nSituation Resident action Staff action\nVisitor entry Provide details and meet guest Record entry and exit\nLost key Notify hostel office Review access and arrange replacement",
+                "section": "4. Visitors and Access",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.028484848484848488,
+                "bm25_rank": 15,
+                "dense_rank": 6
+            },
+            {
+                "score": 0.0,
+                "text": "Users should return items by the due date. Lost or damaged items must be reported promptly to the circulation\ndesk.\nIssue Required action Report to\nOverdue item Return or contact staff Circulation desk\nLost item Submit lost-item declaration Library administration\nDamaged item Present item for inspection Circulation desk",
+                "section": "4. Overdue and Damaged Items",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.028381642512077296,
+                "bm25_rank": 9,
+                "dense_rank": 12
+            },
+            {
+                "score": 0.0,
+                "text": "A request should identify the room or facility, describe the issue, state when it began, and indicate whether there is\nan immediate safety concern. Staff record the priority and action taken.\nPriority Example Initial response target\nEmergency Smoke, exposed wiring, major leak Immediately\nHigh Broken door lock, no running water Within 4 hours\nNormal Minor plumbing issue Within 2 working days\nLow Cosmetic paint damage Within 5 working days",
+                "section": "2. Maintenance Requests",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.027212143650499815,
+                "bm25_rank": 13,
+                "dense_rank": 14
+            },
+            {
+                "score": 0.0,
+                "text": "Leave kitchens, washrooms, laundry rooms, and common rooms clean after use. Place waste in labelled bins and\nfollow posted appliance rules.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Shared Facilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.026856524873828405,
+                "bm25_rank": 16,
+                "dense_rank": 13
+            },
+            {
+                "score": 0.0,
+                "text": "Keep corridors, stairways, and fire exits clear. When an alarm sounds, leave by the nearest safe exit and proceed\nto the assembly point. Do not use lifts during a fire evacuation.",
+                "section": "3. Fire and Evacuation",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02667140825035562,
+                "bm25_rank": 14,
+                "dense_rank": 16
+            }
+        ]
+    },
+    {
+        "query": "library membership renewal",
+        "candidates": [
+            {
+                "score": 4.000122738669552,
+                "text": "Borrowing privileges depend on membership category. Reference-only items must remain inside the library.\nHigh-demand materials may have shorter loan periods.\nMembership Maximum items Loan period Renewals\nUndergraduate 4 14 days 1\nPostgraduate 6 21 days 1\nFaculty 10 30 days 2\nVisiting reader 2 7 days 0",
+                "section": "2. Borrowing Limits",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.03278688524590164,
+                "bm25_rank": 1,
+                "dense_rank": 1
+            },
+            {
+                "score": 1.8360229778781696,
+                "text": "Library Operations and Borrowing Manual\nVersion 2.1 | Effective 15 February 2026 | Library Services",
+                "section": "Introduction",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.03200204813108039,
+                "bm25_rank": 3,
+                "dense_rank": 2
+            },
+            {
+                "score": 2.5109114881808074,
+                "text": "Loans may be renewed through the portal or circulation desk unless another user has reserved the item or the\naccount has a restriction. Reserved items are held for two working days.",
+                "section": "3. Renewal and Reservation",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.031754032258064516,
+                "bm25_rank": 2,
+                "dense_rank": 4
+            },
+            {
+                "score": 1.7506100074011857,
+                "text": "Registered students and employees may use the library. Visitors must sign the register and present approved\nidentification.",
+                "section": "1. Library Access",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.03149801587301587,
+                "bm25_rank": 4,
+                "dense_rank": 3
+            },
+            {
+                "score": 0.8990042831159382,
+                "text": "Users should return items by the due date. Lost or damaged items must be reported promptly to the circulation\ndesk.\nIssue Required action Report to\nOverdue item Return or contact staff Circulation desk\nLost item Submit lost-item declaration Library administration\nDamaged item Present item for inspection Circulation desk",
+                "section": "4. Overdue and Damaged Items",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.03076923076923077,
+                "bm25_rank": 5,
+                "dense_rank": 5
+            },
+            {
+                "score": 0.0,
+                "text": "Student Services Policy Manual\nVersion 1.0 | Effective 1 January 2026 | Student Affairs",
+                "section": "Introduction",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03007688828584351,
+                "bm25_rank": 6,
+                "dense_rank": 7
+            },
+            {
+                "score": 0.0,
+                "text": "If a request misses its response target, the student may ask the department coordinator to review it. Appeals\nshould be submitted within five working days.\nService records must be stored only in approved systems. Staff should collect only the information needed to\nresolve a request.\nSample document for PDF ingestion practice Page 1",
+                "section": "3. Escalation and Privacy",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02964426877470356,
+                "bm25_rank": 9,
+                "dense_rank": 6
+            },
+            {
+                "score": 0.0,
+                "text": "This manual describes student-facing procedures at a fictional institution. It covers identity verification, service\nrequests, response targets, escalation, and privacy.\nThe policy applies to enrolled students, service-desk staff, department coordinators, and authorised administrators.\nRequest category Examples Responsible team Target response\nAccount access Password reset, login issue IT Help Desk 1 working day\nAcademic records Transcript, attendance query Academic Office 3 working days\nFacilities Classroom equipment issue Campus Operations 2 working days",
+                "section": "1. Purpose and Scope",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029631255487269532,
+                "bm25_rank": 7,
+                "dense_rank": 8
+            },
+            {
+                "score": 0.0,
+                "text": "Before changing account details or releasing a confidential record, staff must verify identity using an approved\ncampus card or authenticated student portal.\nEmail requests for non-sensitive services must come from the registered institutional email address.\nMethod Acceptable use Additional check\nCampus identity card In-person requests Match photo and student number\nStudent portal Online requests Authenticated session\nInstitution email Routine enquiries Confirm sender address",
+                "section": "2. Identity Verification",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02919863597612958,
+                "bm25_rank": 8,
+                "dense_rank": 9
+            },
+            {
+                "score": 0.0,
+                "text": "Hostel Safety and Maintenance Policy\nVersion 1.3 | Effective 1 March 2026 | Residential Services",
+                "section": "Introduction",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.028370221327967807,
+                "bm25_rank": 11,
+                "dense_rank": 10
+            },
+            {
+                "score": 0.0,
+                "text": "Users must keep noise low in quiet zones, use food only in designated areas, and leave shared study spaces\nclean.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Quiet Study",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.027984344422700584,
+                "bm25_rank": 10,
+                "dense_rank": 13
+            },
+            {
+                "score": 0.0,
+                "text": "Visitors must register at the hostel entrance and comply with visiting hours. Residents must not share keys or\naccess cards. Lost keys must be reported promptly.\nSituation Resident action Staff action\nVisitor entry Provide details and meet guest Record entry and exit\nLost key Notify hostel office Review access and arrange replacement",
+                "section": "4. Visitors and Access",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.027417840375586856,
+                "bm25_rank": 15,
+                "dense_rank": 11
+            },
+            {
+                "score": 0.0,
+                "text": "Residents must follow posted safety instructions, keep shared areas clear, and report unsafe conditions promptly.\nEmergencies must be reported immediately to hostel staff or local emergency services.",
+                "section": "1. Resident Responsibilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.027222222222222224,
+                "bm25_rank": 12,
+                "dense_rank": 15
+            },
+            {
+                "score": 0.0,
+                "text": "A request should identify the room or facility, describe the issue, state when it began, and indicate whether there is\nan immediate safety concern. Staff record the priority and action taken.\nPriority Example Initial response target\nEmergency Smoke, exposed wiring, major leak Immediately\nHigh Broken door lock, no running water Within 4 hours\nNormal Minor plumbing issue Within 2 working days\nLow Cosmetic paint damage Within 5 working days",
+                "section": "2. Maintenance Requests",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.027212143650499815,
+                "bm25_rank": 13,
+                "dense_rank": 14
+            },
+            {
+                "score": 0.0,
+                "text": "Leave kitchens, washrooms, laundry rooms, and common rooms clean after use. Place waste in labelled bins and\nfollow posted appliance rules.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Shared Facilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.027046783625730993,
+                "bm25_rank": 16,
+                "dense_rank": 12
+            },
+            {
+                "score": 0.0,
+                "text": "Keep corridors, stairways, and fire exits clear. When an alarm sounds, leave by the nearest safe exit and proceed\nto the assembly point. Do not use lifts during a fire evacuation.",
+                "section": "3. Fire and Evacuation",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02667140825035562,
+                "bm25_rank": 14,
+                "dense_rank": 16
+            }
+        ]
+    },
+    {
+        "query": "நூலக உறுப்பினர் பதிவை எவ்வாறு புதுப்பிப்பது?",
+        "candidates": [
+            {
+                "score": 0.0,
+                "text": "This manual describes student-facing procedures at a fictional institution. It covers identity verification, service\nrequests, response targets, escalation, and privacy.\nThe policy applies to enrolled students, service-desk staff, department coordinators, and authorised administrators.\nRequest category Examples Responsible team Target response\nAccount access Password reset, login issue IT Help Desk 1 working day\nAcademic records Transcript, attendance query Academic Office 3 working days\nFacilities Classroom equipment issue Campus Operations 2 working days",
+                "section": "1. Purpose and Scope",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03252247488101534,
+                "bm25_rank": 2,
+                "dense_rank": 1
+            },
+            {
+                "score": 0.0,
+                "text": "Student Services Policy Manual\nVersion 1.0 | Effective 1 January 2026 | Student Affairs",
+                "section": "Introduction",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.032018442622950824,
+                "bm25_rank": 1,
+                "dense_rank": 4
+            },
+            {
+                "score": 0.0,
+                "text": "Library Operations and Borrowing Manual\nVersion 2.1 | Effective 15 February 2026 | Library Services",
+                "section": "Introduction",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.0315136476426799,
+                "bm25_rank": 5,
+                "dense_rank": 2
+            },
+            {
+                "score": 0.0,
+                "text": "Registered students and employees may use the library. Visitors must sign the register and present approved\nidentification.",
+                "section": "1. Library Access",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.030536130536130537,
+                "bm25_rank": 6,
+                "dense_rank": 5
+            },
+            {
+                "score": 0.0,
+                "text": "Users should return items by the due date. Lost or damaged items must be reported promptly to the circulation\ndesk.\nIssue Required action Report to\nOverdue item Return or contact staff Circulation desk\nLost item Submit lost-item declaration Library administration\nDamaged item Present item for inspection Circulation desk",
+                "section": "4. Overdue and Damaged Items",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.03036576949620428,
+                "bm25_rank": 9,
+                "dense_rank": 3
+            },
+            {
+                "score": 0.0,
+                "text": "If a request misses its response target, the student may ask the department coordinator to review it. Appeals\nshould be submitted within five working days.\nService records must be stored only in approved systems. Staff should collect only the information needed to\nresolve a request.\nSample document for PDF ingestion practice Page 1",
+                "section": "3. Escalation and Privacy",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029910714285714284,
+                "bm25_rank": 4,
+                "dense_rank": 10
+            },
+            {
+                "score": 0.0,
+                "text": "Loans may be renewed through the portal or circulation desk unless another user has reserved the item or the\naccount has a restriction. Reserved items are held for two working days.",
+                "section": "3. Renewal and Reservation",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.029857397504456328,
+                "bm25_rank": 8,
+                "dense_rank": 6
+            },
+            {
+                "score": 0.0,
+                "text": "Before changing account details or releasing a confidential record, staff must verify identity using an approved\ncampus card or authenticated student portal.\nEmail requests for non-sensitive services must come from the registered institutional email address.\nMethod Acceptable use Additional check\nCampus identity card In-person requests Match photo and student number\nStudent portal Online requests Authenticated session\nInstitution email Routine enquiries Confirm sender address",
+                "section": "2. Identity Verification",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029571646010002173,
+                "bm25_rank": 3,
+                "dense_rank": 13
+            },
+            {
+                "score": 0.0,
+                "text": "Borrowing privileges depend on membership category. Reference-only items must remain inside the library.\nHigh-demand materials may have shorter loan periods.\nMembership Maximum items Loan period Renewals\nUndergraduate 4 14 days 1\nPostgraduate 6 21 days 1\nFaculty 10 30 days 2\nVisiting reader 2 7 days 0",
+                "section": "2. Borrowing Limits",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.029418126757516764,
+                "bm25_rank": 7,
+                "dense_rank": 9
+            },
+            {
+                "score": 0.0,
+                "text": "Hostel Safety and Maintenance Policy\nVersion 1.3 | Effective 1 March 2026 | Residential Services",
+                "section": "Introduction",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02900988017658188,
+                "bm25_rank": 11,
+                "dense_rank": 7
+            },
+            {
+                "score": 0.0,
+                "text": "Visitors must register at the hostel entrance and comply with visiting hours. Residents must not share keys or\naccess cards. Lost keys must be reported promptly.\nSituation Resident action Staff action\nVisitor entry Provide details and meet guest Record entry and exit\nLost key Notify hostel office Review access and arrange replacement",
+                "section": "4. Visitors and Access",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02803921568627451,
+                "bm25_rank": 15,
+                "dense_rank": 8
+            },
+            {
+                "score": 0.0,
+                "text": "Residents must follow posted safety instructions, keep shared areas clear, and report unsafe conditions promptly.\nEmergencies must be reported immediately to hostel staff or local emergency services.",
+                "section": "1. Resident Responsibilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02797339593114241,
+                "bm25_rank": 12,
+                "dense_rank": 11
+            },
+            {
+                "score": 0.0,
+                "text": "Users must keep noise low in quiet zones, use food only in designated areas, and leave shared study spaces\nclean.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Quiet Study",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.027443609022556388,
+                "bm25_rank": 10,
+                "dense_rank": 16
+            },
+            {
+                "score": 0.0,
+                "text": "A request should identify the room or facility, describe the issue, state when it began, and indicate whether there is\nan immediate safety concern. Staff record the priority and action taken.\nPriority Example Initial response target\nEmergency Smoke, exposed wiring, major leak Immediately\nHigh Broken door lock, no running water Within 4 hours\nNormal Minor plumbing issue Within 2 working days\nLow Cosmetic paint damage Within 5 working days",
+                "section": "2. Maintenance Requests",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.027212143650499815,
+                "bm25_rank": 13,
+                "dense_rank": 14
+            },
+            {
+                "score": 0.0,
+                "text": "Leave kitchens, washrooms, laundry rooms, and common rooms clean after use. Place waste in labelled bins and\nfollow posted appliance rules.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Shared Facilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.027046783625730993,
+                "bm25_rank": 16,
+                "dense_rank": 12
+            },
+            {
+                "score": 0.0,
+                "text": "Keep corridors, stairways, and fire exits clear. When an alarm sounds, leave by the nearest safe exit and proceed\nto the assembly point. Do not use lifts during a fire evacuation.",
+                "section": "3. Fire and Evacuation",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02684684684684685,
+                "bm25_rank": 14,
+                "dense_rank": 15
+            }
+        ]
+    },
+    {
+        "query": "hostel visitor registration",
+        "candidates": [
+            {
+                "score": 3.7492151251565526,
+                "text": "Visitors must register at the hostel entrance and comply with visiting hours. Residents must not share keys or\naccess cards. Lost keys must be reported promptly.\nSituation Resident action Staff action\nVisitor entry Provide details and meet guest Record entry and exit\nLost key Notify hostel office Review access and arrange replacement",
+                "section": "4. Visitors and Access",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03278688524590164,
+                "bm25_rank": 1,
+                "dense_rank": 1
+            },
+            {
+                "score": 1.8935817483067756,
+                "text": "Hostel Safety and Maintenance Policy\nVersion 1.3 | Effective 1 March 2026 | Residential Services",
+                "section": "Introduction",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03225806451612903,
+                "bm25_rank": 2,
+                "dense_rank": 2
+            },
+            {
+                "score": 0.0,
+                "text": "Before changing account details or releasing a confidential record, staff must verify identity using an approved\ncampus card or authenticated student portal.\nEmail requests for non-sensitive services must come from the registered institutional email address.\nMethod Acceptable use Additional check\nCampus identity card In-person requests Match photo and student number\nStudent portal Online requests Authenticated session\nInstitution email Routine enquiries Confirm sender address",
+                "section": "2. Identity Verification",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.030776515151515152,
+                "bm25_rank": 6,
+                "dense_rank": 4
+            },
+            {
+                "score": 1.5413784781489666,
+                "text": "Residents must follow posted safety instructions, keep shared areas clear, and report unsafe conditions promptly.\nEmergencies must be reported immediately to hostel staff or local emergency services.",
+                "section": "1. Resident Responsibilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03057889822595705,
+                "bm25_rank": 3,
+                "dense_rank": 8
+            },
+            {
+                "score": 0.0,
+                "text": "Registered students and employees may use the library. Visitors must sign the register and present approved\nidentification.",
+                "section": "1. Library Access",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.03036576949620428,
+                "bm25_rank": 9,
+                "dense_rank": 3
+            },
+            {
+                "score": 0.0,
+                "text": "This manual describes student-facing procedures at a fictional institution. It covers identity verification, service\nrequests, response targets, escalation, and privacy.\nThe policy applies to enrolled students, service-desk staff, department coordinators, and authorised administrators.\nRequest category Examples Responsible team Target response\nAccount access Password reset, login issue IT Help Desk 1 working day\nAcademic records Transcript, attendance query Academic Office 3 working days\nFacilities Classroom equipment issue Campus Operations 2 working days",
+                "section": "1. Purpose and Scope",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.030309988518943745,
+                "bm25_rank": 5,
+                "dense_rank": 7
+            },
+            {
+                "score": 0.0,
+                "text": "Student Services Policy Manual\nVersion 1.0 | Effective 1 January 2026 | Student Affairs",
+                "section": "Introduction",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.030117753623188408,
+                "bm25_rank": 4,
+                "dense_rank": 9
+            },
+            {
+                "score": 0.0,
+                "text": "Loans may be renewed through the portal or circulation desk unless another user has reserved the item or the\naccount has a restriction. Reserved items are held for two working days.",
+                "section": "3. Renewal and Reservation",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.02946912242686891,
+                "bm25_rank": 11,
+                "dense_rank": 5
+            },
+            {
+                "score": 0.0,
+                "text": "Borrowing privileges depend on membership category. Reference-only items must remain inside the library.\nHigh-demand materials may have shorter loan periods.\nMembership Maximum items Loan period Renewals\nUndergraduate 4 14 days 1\nPostgraduate 6 21 days 1\nFaculty 10 30 days 2\nVisiting reader 2 7 days 0",
+                "section": "2. Borrowing Limits",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.029437229437229435,
+                "bm25_rank": 10,
+                "dense_rank": 6
+            },
+            {
+                "score": 0.0,
+                "text": "If a request misses its response target, the student may ask the department coordinator to review it. Appeals\nshould be submitted within five working days.\nService records must be stored only in approved systems. Staff should collect only the information needed to\nresolve a request.\nSample document for PDF ingestion practice Page 1",
+                "section": "3. Escalation and Privacy",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029211087420042643,
+                "bm25_rank": 7,
+                "dense_rank": 10
+            },
+            {
+                "score": 0.0,
+                "text": "Library Operations and Borrowing Manual\nVersion 2.1 | Effective 15 February 2026 | Library Services",
+                "section": "Introduction",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.028404512489927477,
+                "bm25_rank": 8,
+                "dense_rank": 13
+            },
+            {
+                "score": 0.0,
+                "text": "Users should return items by the due date. Lost or damaged items must be reported promptly to the circulation\ndesk.\nIssue Required action Report to\nOverdue item Return or contact staff Circulation desk\nLost item Submit lost-item declaration Library administration\nDamaged item Present item for inspection Circulation desk",
+                "section": "4. Overdue and Damaged Items",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.027777777777777776,
+                "bm25_rank": 12,
+                "dense_rank": 12
+            },
+            {
+                "score": 0.0,
+                "text": "A request should identify the room or facility, describe the issue, state when it began, and indicate whether there is\nan immediate safety concern. Staff record the priority and action taken.\nPriority Example Initial response target\nEmergency Smoke, exposed wiring, major leak Immediately\nHigh Broken door lock, no running water Within 4 hours\nNormal Minor plumbing issue Within 2 working days\nLow Cosmetic paint damage Within 5 working days",
+                "section": "2. Maintenance Requests",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.027598020555767037,
+                "bm25_rank": 14,
+                "dense_rank": 11
+            },
+            {
+                "score": 0.0,
+                "text": "Users must keep noise low in quiet zones, use food only in designated areas, and leave shared study spaces\nclean.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Quiet Study",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.027031963470319637,
+                "bm25_rank": 13,
+                "dense_rank": 15
+            },
+            {
+                "score": 0.0,
+                "text": "Leave kitchens, washrooms, laundry rooms, and common rooms clean after use. Place waste in labelled bins and\nfollow posted appliance rules.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Shared Facilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02667140825035562,
+                "bm25_rank": 16,
+                "dense_rank": 14
+            },
+            {
+                "score": 0.0,
+                "text": "Keep corridors, stairways, and fire exits clear. When an alarm sounds, leave by the nearest safe exit and proceed\nto the assembly point. Do not use lifts during a fire evacuation.",
+                "section": "3. Fire and Evacuation",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02649122807017544,
+                "bm25_rank": 15,
+                "dense_rank": 16
+            }
+        ]
+    },
+    {
+        "query": "விடுதிக்கு வரும் பார்வையாளர்கள் எவ்வாறு பதிவு செய்ய வேண்டும்?",
+        "candidates": [
+            {
+                "score": 0.0,
+                "text": "This manual describes student-facing procedures at a fictional institution. It covers identity verification, service\nrequests, response targets, escalation, and privacy.\nThe policy applies to enrolled students, service-desk staff, department coordinators, and authorised administrators.\nRequest category Examples Responsible team Target response\nAccount access Password reset, login issue IT Help Desk 1 working day\nAcademic records Transcript, attendance query Academic Office 3 working days\nFacilities Classroom equipment issue Campus Operations 2 working days",
+                "section": "1. Purpose and Scope",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.031754032258064516,
+                "bm25_rank": 2,
+                "dense_rank": 4
+            },
+            {
+                "score": 0.0,
+                "text": "Student Services Policy Manual\nVersion 1.0 | Effective 1 January 2026 | Student Affairs",
+                "section": "Introduction",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.031099324975891997,
+                "bm25_rank": 1,
+                "dense_rank": 8
+            },
+            {
+                "score": 0.0,
+                "text": "Registered students and employees may use the library. Visitors must sign the register and present approved\nidentification.",
+                "section": "1. Library Access",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.030303030303030304,
+                "bm25_rank": 6,
+                "dense_rank": 6
+            },
+            {
+                "score": 0.0,
+                "text": "Residents must follow posted safety instructions, keep shared areas clear, and report unsafe conditions promptly.\nEmergencies must be reported immediately to hostel staff or local emergency services.",
+                "section": "1. Resident Responsibilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.030017921146953404,
+                "bm25_rank": 12,
+                "dense_rank": 2
+            },
+            {
+                "score": 0.0,
+                "text": "Hostel Safety and Maintenance Policy\nVersion 1.3 | Effective 1 March 2026 | Residential Services",
+                "section": "Introduction",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029957522915269395,
+                "bm25_rank": 11,
+                "dense_rank": 3
+            },
+            {
+                "score": 0.0,
+                "text": "Before changing account details or releasing a confidential record, staff must verify identity using an approved\ncampus card or authenticated student portal.\nEmail requests for non-sensitive services must come from the registered institutional email address.\nMethod Acceptable use Additional check\nCampus identity card In-person requests Match photo and student number\nStudent portal Online requests Authenticated session\nInstitution email Routine enquiries Confirm sender address",
+                "section": "2. Identity Verification",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02976190476190476,
+                "bm25_rank": 3,
+                "dense_rank": 12
+            },
+            {
+                "score": 0.0,
+                "text": "Visitors must register at the hostel entrance and comply with visiting hours. Residents must not share keys or\naccess cards. Lost keys must be reported promptly.\nSituation Resident action Staff action\nVisitor entry Provide details and meet guest Record entry and exit\nLost key Notify hostel office Review access and arrange replacement",
+                "section": "4. Visitors and Access",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029726775956284153,
+                "bm25_rank": 15,
+                "dense_rank": 1
+            },
+            {
+                "score": 0.0,
+                "text": "If a request misses its response target, the student may ask the department coordinator to review it. Appeals\nshould be submitted within five working days.\nService records must be stored only in approved systems. Staff should collect only the information needed to\nresolve a request.\nSample document for PDF ingestion practice Page 1",
+                "section": "3. Escalation and Privacy",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029709507042253523,
+                "bm25_rank": 4,
+                "dense_rank": 11
+            },
+            {
+                "score": 0.0,
+                "text": "Users should return items by the due date. Lost or damaged items must be reported promptly to the circulation\ndesk.\nIssue Required action Report to\nOverdue item Return or contact staff Circulation desk\nLost item Submit lost-item declaration Library administration\nDamaged item Present item for inspection Circulation desk",
+                "section": "4. Overdue and Damaged Items",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.029418126757516764,
+                "bm25_rank": 9,
+                "dense_rank": 7
+            },
+            {
+                "score": 0.0,
+                "text": "Loans may be renewed through the portal or circulation desk unless another user has reserved the item or the\naccount has a restriction. Reserved items are held for two working days.",
+                "section": "3. Renewal and Reservation",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.02919863597612958,
+                "bm25_rank": 8,
+                "dense_rank": 9
+            },
+            {
+                "score": 0.0,
+                "text": "Keep corridors, stairways, and fire exits clear. When an alarm sounds, leave by the nearest safe exit and proceed\nto the assembly point. Do not use lifts during a fire evacuation.",
+                "section": "3. Fire and Evacuation",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.0288981288981289,
+                "bm25_rank": 14,
+                "dense_rank": 5
+            },
+            {
+                "score": 0.0,
+                "text": "Library Operations and Borrowing Manual\nVersion 2.1 | Effective 15 February 2026 | Library Services",
+                "section": "Introduction",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.02871794871794872,
+                "bm25_rank": 5,
+                "dense_rank": 15
+            },
+            {
+                "score": 0.0,
+                "text": "Borrowing privileges depend on membership category. Reference-only items must remain inside the library.\nHigh-demand materials may have shorter loan periods.\nMembership Maximum items Loan period Renewals\nUndergraduate 4 14 days 1\nPostgraduate 6 21 days 1\nFaculty 10 30 days 2\nVisiting reader 2 7 days 0",
+                "section": "2. Borrowing Limits",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.028083267871170464,
+                "bm25_rank": 7,
+                "dense_rank": 16
+            },
+            {
+                "score": 0.0,
+                "text": "A request should identify the room or facility, describe the issue, state when it began, and indicate whether there is\nan immediate safety concern. Staff record the priority and action taken.\nPriority Example Initial response target\nEmergency Smoke, exposed wiring, major leak Immediately\nHigh Broken door lock, no running water Within 4 hours\nNormal Minor plumbing issue Within 2 working days\nLow Cosmetic paint damage Within 5 working days",
+                "section": "2. Maintenance Requests",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.027984344422700584,
+                "bm25_rank": 13,
+                "dense_rank": 10
+            },
+            {
+                "score": 0.0,
+                "text": "Users must keep noise low in quiet zones, use food only in designated areas, and leave shared study spaces\nclean.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Quiet Study",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.027799227799227798,
+                "bm25_rank": 10,
+                "dense_rank": 14
+            },
+            {
+                "score": 0.0,
+                "text": "Leave kitchens, washrooms, laundry rooms, and common rooms clean after use. Place waste in labelled bins and\nfollow posted appliance rules.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Shared Facilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.026856524873828405,
+                "bm25_rank": 16,
+                "dense_rank": 13
+            }
+        ]
+    },
+    {
+        "query": "hostel maintenance complaints",
+        "candidates": [
+            {
+                "score": 4.35938054093816,
+                "text": "Hostel Safety and Maintenance Policy\nVersion 1.3 | Effective 1 March 2026 | Residential Services",
+                "section": "Introduction",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03278688524590164,
+                "bm25_rank": 1,
+                "dense_rank": 1
+            },
+            {
+                "score": 1.7327359050136923,
+                "text": "Visitors must register at the hostel entrance and comply with visiting hours. Residents must not share keys or\naccess cards. Lost keys must be reported promptly.\nSituation Resident action Staff action\nVisitor entry Provide details and meet guest Record entry and exit\nLost key Notify hostel office Review access and arrange replacement",
+                "section": "4. Visitors and Access",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03225806451612903,
+                "bm25_rank": 2,
+                "dense_rank": 2
+            },
+            {
+                "score": 1.5413784781489666,
+                "text": "Residents must follow posted safety instructions, keep shared areas clear, and report unsafe conditions promptly.\nEmergencies must be reported immediately to hostel staff or local emergency services.",
+                "section": "1. Resident Responsibilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03149801587301587,
+                "bm25_rank": 3,
+                "dense_rank": 4
+            },
+            {
+                "score": 1.3198117879363838,
+                "text": "A request should identify the room or facility, describe the issue, state when it began, and indicate whether there is\nan immediate safety concern. Staff record the priority and action taken.\nPriority Example Initial response target\nEmergency Smoke, exposed wiring, major leak Immediately\nHigh Broken door lock, no running water Within 4 hours\nNormal Minor plumbing issue Within 2 working days\nLow Cosmetic paint damage Within 5 working days",
+                "section": "2. Maintenance Requests",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03149801587301587,
+                "bm25_rank": 4,
+                "dense_rank": 3
+            },
+            {
+                "score": 0.0,
+                "text": "This manual describes student-facing procedures at a fictional institution. It covers identity verification, service\nrequests, response targets, escalation, and privacy.\nThe policy applies to enrolled students, service-desk staff, department coordinators, and authorised administrators.\nRequest category Examples Responsible team Target response\nAccount access Password reset, login issue IT Help Desk 1 working day\nAcademic records Transcript, attendance query Academic Office 3 working days\nFacilities Classroom equipment issue Campus Operations 2 working days",
+                "section": "1. Purpose and Scope",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03007688828584351,
+                "bm25_rank": 6,
+                "dense_rank": 7
+            },
+            {
+                "score": 0.0,
+                "text": "Before changing account details or releasing a confidential record, staff must verify identity using an approved\ncampus card or authenticated student portal.\nEmail requests for non-sensitive services must come from the registered institutional email address.\nMethod Acceptable use Additional check\nCampus identity card In-person requests Match photo and student number\nStudent portal Online requests Authenticated session\nInstitution email Routine enquiries Confirm sender address",
+                "section": "2. Identity Verification",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029418126757516764,
+                "bm25_rank": 7,
+                "dense_rank": 9
+            },
+            {
+                "score": 0.0,
+                "text": "Student Services Policy Manual\nVersion 1.0 | Effective 1 January 2026 | Student Affairs",
+                "section": "Introduction",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029273504273504274,
+                "bm25_rank": 5,
+                "dense_rank": 12
+            },
+            {
+                "score": 0.0,
+                "text": "Users should return items by the due date. Lost or damaged items must be reported promptly to the circulation\ndesk.\nIssue Required action Report to\nOverdue item Return or contact staff Circulation desk\nLost item Submit lost-item declaration Library administration\nDamaged item Present item for inspection Circulation desk",
+                "section": "4. Overdue and Damaged Items",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.029083245521601686,
+                "bm25_rank": 13,
+                "dense_rank": 5
+            },
+            {
+                "score": 0.0,
+                "text": "If a request misses its response target, the student may ask the department coordinator to review it. Appeals\nshould be submitted within five working days.\nService records must be stored only in approved systems. Staff should collect only the information needed to\nresolve a request.\nSample document for PDF ingestion practice Page 1",
+                "section": "3. Escalation and Privacy",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.028991596638655463,
+                "bm25_rank": 8,
+                "dense_rank": 10
+            },
+            {
+                "score": 0.0,
+                "text": "Loans may be renewed through the portal or circulation desk unless another user has reserved the item or the\naccount has a restriction. Reserved items are held for two working days.",
+                "section": "3. Renewal and Reservation",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.028594771241830064,
+                "bm25_rank": 12,
+                "dense_rank": 8
+            },
+            {
+                "score": 0.0,
+                "text": "Leave kitchens, washrooms, laundry rooms, and common rooms clean after use. Place waste in labelled bins and\nfollow posted appliance rules.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Shared Facilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.028309409888357256,
+                "bm25_rank": 16,
+                "dense_rank": 6
+            },
+            {
+                "score": 0.0,
+                "text": "Borrowing privileges depend on membership category. Reference-only items must remain inside the library.\nHigh-demand materials may have shorter loan periods.\nMembership Maximum items Loan period Renewals\nUndergraduate 4 14 days 1\nPostgraduate 6 21 days 1\nFaculty 10 30 days 2\nVisiting reader 2 7 days 0",
+                "section": "2. Borrowing Limits",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.028169014084507043,
+                "bm25_rank": 11,
+                "dense_rank": 11
+            },
+            {
+                "score": 0.0,
+                "text": "Registered students and employees may use the library. Visitors must sign the register and present approved\nidentification.",
+                "section": "1. Library Access",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.027984344422700584,
+                "bm25_rank": 10,
+                "dense_rank": 13
+            },
+            {
+                "score": 0.0,
+                "text": "Library Operations and Borrowing Manual\nVersion 2.1 | Effective 15 February 2026 | Library Services",
+                "section": "Introduction",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.02782608695652174,
+                "bm25_rank": 9,
+                "dense_rank": 15
+            },
+            {
+                "score": 0.0,
+                "text": "Users must keep noise low in quiet zones, use food only in designated areas, and leave shared study spaces\nclean.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Quiet Study",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.02702702702702703,
+                "bm25_rank": 14,
+                "dense_rank": 14
+            },
+            {
+                "score": 0.0,
+                "text": "Keep corridors, stairways, and fire exits clear. When an alarm sounds, leave by the nearest safe exit and proceed\nto the assembly point. Do not use lifts during a fire evacuation.",
+                "section": "3. Fire and Evacuation",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02649122807017544,
+                "bm25_rank": 15,
+                "dense_rank": 16
+            }
+        ]
+    },
+    {
+        "query": "விடுதியில் பராமரிப்பு பிரச்சினைகளை எவ்வாறு தெரிவிப்பது?",
+        "candidates": [
+            {
+                "score": 0.0,
+                "text": "This manual describes student-facing procedures at a fictional institution. It covers identity verification, service\nrequests, response targets, escalation, and privacy.\nThe policy applies to enrolled students, service-desk staff, department coordinators, and authorised administrators.\nRequest category Examples Responsible team Target response\nAccount access Password reset, login issue IT Help Desk 1 working day\nAcademic records Transcript, attendance query Academic Office 3 working days\nFacilities Classroom equipment issue Campus Operations 2 working days",
+                "section": "1. Purpose and Scope",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03200204813108039,
+                "bm25_rank": 2,
+                "dense_rank": 3
+            },
+            {
+                "score": 0.0,
+                "text": "Student Services Policy Manual\nVersion 1.0 | Effective 1 January 2026 | Student Affairs",
+                "section": "Introduction",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.031099324975891997,
+                "bm25_rank": 1,
+                "dense_rank": 8
+            },
+            {
+                "score": 0.0,
+                "text": "Residents must follow posted safety instructions, keep shared areas clear, and report unsafe conditions promptly.\nEmergencies must be reported immediately to hostel staff or local emergency services.",
+                "section": "1. Resident Responsibilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03028233151183971,
+                "bm25_rank": 12,
+                "dense_rank": 1
+            },
+            {
+                "score": 0.0,
+                "text": "Hostel Safety and Maintenance Policy\nVersion 1.3 | Effective 1 March 2026 | Residential Services",
+                "section": "Introduction",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03021353930031804,
+                "bm25_rank": 11,
+                "dense_rank": 2
+            },
+            {
+                "score": 0.0,
+                "text": "Users should return items by the due date. Lost or damaged items must be reported promptly to the circulation\ndesk.\nIssue Required action Report to\nOverdue item Return or contact staff Circulation desk\nLost item Submit lost-item declaration Library administration\nDamaged item Present item for inspection Circulation desk",
+                "section": "4. Overdue and Damaged Items",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.029418126757516764,
+                "bm25_rank": 9,
+                "dense_rank": 7
+            },
+            {
+                "score": 0.0,
+                "text": "If a request misses its response target, the student may ask the department coordinator to review it. Appeals\nshould be submitted within five working days.\nService records must be stored only in approved systems. Staff should collect only the information needed to\nresolve a request.\nSample document for PDF ingestion practice Page 1",
+                "section": "3. Escalation and Privacy",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.0293236301369863,
+                "bm25_rank": 4,
+                "dense_rank": 13
+            },
+            {
+                "score": 0.0,
+                "text": "A request should identify the room or facility, describe the issue, state when it began, and indicate whether there is\nan immediate safety concern. Staff record the priority and action taken.\nPriority Example Initial response target\nEmergency Smoke, exposed wiring, major leak Immediately\nHigh Broken door lock, no running water Within 4 hours\nNormal Minor plumbing issue Within 2 working days\nLow Cosmetic paint damage Within 5 working days",
+                "section": "2. Maintenance Requests",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.0293236301369863,
+                "bm25_rank": 13,
+                "dense_rank": 4
+            },
+            {
+                "score": 0.0,
+                "text": "Before changing account details or releasing a confidential record, staff must verify identity using an approved\ncampus card or authenticated student portal.\nEmail requests for non-sensitive services must come from the registered institutional email address.\nMethod Acceptable use Additional check\nCampus identity card In-person requests Match photo and student number\nStudent portal Online requests Authenticated session\nInstitution email Routine enquiries Confirm sender address",
+                "section": "2. Identity Verification",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029206349206349208,
+                "bm25_rank": 3,
+                "dense_rank": 15
+            },
+            {
+                "score": 0.0,
+                "text": "Registered students and employees may use the library. Visitors must sign the register and present approved\nidentification.",
+                "section": "1. Library Access",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.02904040404040404,
+                "bm25_rank": 6,
+                "dense_rank": 12
+            },
+            {
+                "score": 0.0,
+                "text": "Library Operations and Borrowing Manual\nVersion 2.1 | Effective 15 February 2026 | Library Services",
+                "section": "Introduction",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.0288981288981289,
+                "bm25_rank": 5,
+                "dense_rank": 14
+            },
+            {
+                "score": 0.0,
+                "text": "Keep corridors, stairways, and fire exits clear. When an alarm sounds, leave by the nearest safe exit and proceed\nto the assembly point. Do not use lifts during a fire evacuation.",
+                "section": "3. Fire and Evacuation",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.0288981288981289,
+                "bm25_rank": 14,
+                "dense_rank": 5
+            },
+            {
+                "score": 0.0,
+                "text": "Loans may be renewed through the portal or circulation desk unless another user has reserved the item or the\naccount has a restriction. Reserved items are held for two working days.",
+                "section": "3. Renewal and Reservation",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.028790389395194696,
+                "bm25_rank": 8,
+                "dense_rank": 11
+            },
+            {
+                "score": 0.0,
+                "text": "Users must keep noise low in quiet zones, use food only in designated areas, and leave shared study spaces\nclean.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Quiet Study",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.02857142857142857,
+                "bm25_rank": 10,
+                "dense_rank": 10
+            },
+            {
+                "score": 0.0,
+                "text": "Leave kitchens, washrooms, laundry rooms, and common rooms clean after use. Place waste in labelled bins and\nfollow posted appliance rules.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Shared Facilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.028309409888357256,
+                "bm25_rank": 16,
+                "dense_rank": 6
+            },
+            {
+                "score": 0.0,
+                "text": "Borrowing privileges depend on membership category. Reference-only items must remain inside the library.\nHigh-demand materials may have shorter loan periods.\nMembership Maximum items Loan period Renewals\nUndergraduate 4 14 days 1\nPostgraduate 6 21 days 1\nFaculty 10 30 days 2\nVisiting reader 2 7 days 0",
+                "section": "2. Borrowing Limits",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.028083267871170464,
+                "bm25_rank": 7,
+                "dense_rank": 16
+            },
+            {
+                "score": 0.0,
+                "text": "Visitors must register at the hostel entrance and comply with visiting hours. Residents must not share keys or\naccess cards. Lost keys must be reported promptly.\nSituation Resident action Staff action\nVisitor entry Provide details and meet guest Record entry and exit\nLost key Notify hostel office Review access and arrange replacement",
+                "section": "4. Visitors and Access",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02782608695652174,
+                "bm25_rank": 15,
+                "dense_rank": 9
+            }
+        ]
+    },
+    {
+        "query": "library borrowing limits and loan periods",
+        "candidates": [
+            {
+                "score": 10.511296435576199,
+                "text": "Borrowing privileges depend on membership category. Reference-only items must remain inside the library.\nHigh-demand materials may have shorter loan periods.\nMembership Maximum items Loan period Renewals\nUndergraduate 4 14 days 1\nPostgraduate 6 21 days 1\nFaculty 10 30 days 2\nVisiting reader 2 7 days 0",
+                "section": "2. Borrowing Limits",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.03278688524590164,
+                "bm25_rank": 1,
+                "dense_rank": 1
+            },
+            {
+                "score": 5.011086022499984,
+                "text": "Library Operations and Borrowing Manual\nVersion 2.1 | Effective 15 February 2026 | Library Services",
+                "section": "Introduction",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.03225806451612903,
+                "bm25_rank": 2,
+                "dense_rank": 2
+            },
+            {
+                "score": 2.6170149920966086,
+                "text": "Registered students and employees may use the library. Visitors must sign the register and present approved\nidentification.",
+                "section": "1. Library Access",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.03149801587301587,
+                "bm25_rank": 3,
+                "dense_rank": 4
+            },
+            {
+                "score": 1.3439359291485569,
+                "text": "Users should return items by the due date. Lost or damaged items must be reported promptly to the circulation\ndesk.\nIssue Required action Report to\nOverdue item Return or contact staff Circulation desk\nLost item Submit lost-item declaration Library administration\nDamaged item Present item for inspection Circulation desk",
+                "section": "4. Overdue and Damaged Items",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.029709507042253523,
+                "bm25_rank": 4,
+                "dense_rank": 11
+            },
+            {
+                "score": 0.7092642519904296,
+                "text": "Hostel Safety and Maintenance Policy\nVersion 1.3 | Effective 1 March 2026 | Residential Services",
+                "section": "Introduction",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029631255487269532,
+                "bm25_rank": 8,
+                "dense_rank": 7
+            },
+            {
+                "score": 0.5436369880860723,
+                "text": "Loans may be renewed through the portal or circulation desk unless another user has reserved the item or the\naccount has a restriction. Reserved items are held for two working days.",
+                "section": "3. Renewal and Reservation",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.029571646010002173,
+                "bm25_rank": 13,
+                "dense_rank": 3
+            },
+            {
+                "score": 0.7793868031462401,
+                "text": "Leave kitchens, washrooms, laundry rooms, and common rooms clean after use. Place waste in labelled bins and\nfollow posted appliance rules.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Shared Facilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029418126757516764,
+                "bm25_rank": 7,
+                "dense_rank": 9
+            },
+            {
+                "score": 0.9166153957927337,
+                "text": "Visitors must register at the hostel entrance and comply with visiting hours. Residents must not share keys or\naccess cards. Lost keys must be reported promptly.\nSituation Resident action Staff action\nVisitor entry Provide details and meet guest Record entry and exit\nLost key Notify hostel office Review access and arrange replacement",
+                "section": "4. Visitors and Access",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029273504273504274,
+                "bm25_rank": 5,
+                "dense_rank": 12
+            },
+            {
+                "score": 0.6938502508605537,
+                "text": "This manual describes student-facing procedures at a fictional institution. It covers identity verification, service\nrequests, response targets, escalation, and privacy.\nThe policy applies to enrolled students, service-desk staff, department coordinators, and authorised administrators.\nRequest category Examples Responsible team Target response\nAccount access Password reset, login issue IT Help Desk 1 working day\nAcademic records Transcript, attendance query Academic Office 3 working days\nFacilities Classroom equipment issue Campus Operations 2 working days",
+                "section": "1. Purpose and Scope",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02919863597612958,
+                "bm25_rank": 9,
+                "dense_rank": 8
+            },
+            {
+                "score": 0.43253177047064895,
+                "text": "If a request misses its response target, the student may ask the department coordinator to review it. Appeals\nshould be submitted within five working days.\nService records must be stored only in approved systems. Staff should collect only the information needed to\nresolve a request.\nSample document for PDF ingestion practice Page 1",
+                "section": "3. Escalation and Privacy",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.0288981288981289,
+                "bm25_rank": 14,
+                "dense_rank": 5
+            },
+            {
+                "score": 0.8767719333157487,
+                "text": "Keep corridors, stairways, and fire exits clear. When an alarm sounds, leave by the nearest safe exit and proceed\nto the assembly point. Do not use lifts during a fire evacuation.",
+                "section": "3. Fire and Evacuation",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.028309409888357256,
+                "bm25_rank": 6,
+                "dense_rank": 16
+            },
+            {
+                "score": 0.0,
+                "text": "Student Services Policy Manual\nVersion 1.0 | Effective 1 January 2026 | Student Affairs",
+                "section": "Introduction",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.028309409888357256,
+                "bm25_rank": 16,
+                "dense_rank": 6
+            },
+            {
+                "score": 0.5702709002352241,
+                "text": "Users must keep noise low in quiet zones, use food only in designated areas, and leave shared study spaces\nclean.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Quiet Study",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.02817460317460317,
+                "bm25_rank": 12,
+                "dense_rank": 10
+            },
+            {
+                "score": 0.5839037643427415,
+                "text": "A request should identify the room or facility, describe the issue, state when it began, and indicate whether there is\nan immediate safety concern. Staff record the priority and action taken.\nPriority Example Initial response target\nEmergency Smoke, exposed wiring, major leak Immediately\nHigh Broken door lock, no running water Within 4 hours\nNormal Minor plumbing issue Within 2 working days\nLow Cosmetic paint damage Within 5 working days",
+                "section": "2. Maintenance Requests",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.027984344422700584,
+                "bm25_rank": 10,
+                "dense_rank": 13
+            },
+            {
+                "score": 0.577342200470639,
+                "text": "Residents must follow posted safety instructions, keep shared areas clear, and report unsafe conditions promptly.\nEmergencies must be reported immediately to hostel staff or local emergency services.",
+                "section": "1. Resident Responsibilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.027417840375586856,
+                "bm25_rank": 11,
+                "dense_rank": 15
+            },
+            {
+                "score": 0.3924304930679269,
+                "text": "Before changing account details or releasing a confidential record, staff must verify identity using an approved\ncampus card or authenticated student portal.\nEmail requests for non-sensitive services must come from the registered institutional email address.\nMethod Acceptable use Additional check\nCampus identity card In-person requests Match photo and student number\nStudent portal Online requests Authenticated session\nInstitution email Routine enquiries Confirm sender address",
+                "section": "2. Identity Verification",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02684684684684685,
+                "bm25_rank": 15,
+                "dense_rank": 14
+            }
+        ]
+    },
+    {
+        "query": "நூலகத்தில் புத்தகங்களை எத்தனை நாட்களுக்கு கடன் பெறலாம்?",
+        "candidates": [
+            {
+                "score": 0.0,
+                "text": "This manual describes student-facing procedures at a fictional institution. It covers identity verification, service\nrequests, response targets, escalation, and privacy.\nThe policy applies to enrolled students, service-desk staff, department coordinators, and authorised administrators.\nRequest category Examples Responsible team Target response\nAccount access Password reset, login issue IT Help Desk 1 working day\nAcademic records Transcript, attendance query Academic Office 3 working days\nFacilities Classroom equipment issue Campus Operations 2 working days",
+                "section": "1. Purpose and Scope",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03200204813108039,
+                "bm25_rank": 2,
+                "dense_rank": 3
+            },
+            {
+                "score": 0.0,
+                "text": "Student Services Policy Manual\nVersion 1.0 | Effective 1 January 2026 | Student Affairs",
+                "section": "Introduction",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03177805800756621,
+                "bm25_rank": 1,
+                "dense_rank": 5
+            },
+            {
+                "score": 0.0,
+                "text": "Library Operations and Borrowing Manual\nVersion 2.1 | Effective 15 February 2026 | Library Services",
+                "section": "Introduction",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.03177805800756621,
+                "bm25_rank": 5,
+                "dense_rank": 1
+            },
+            {
+                "score": 0.0,
+                "text": "Borrowing privileges depend on membership category. Reference-only items must remain inside the library.\nHigh-demand materials may have shorter loan periods.\nMembership Maximum items Loan period Renewals\nUndergraduate 4 14 days 1\nPostgraduate 6 21 days 1\nFaculty 10 30 days 2\nVisiting reader 2 7 days 0",
+                "section": "2. Borrowing Limits",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.031054405392392875,
+                "bm25_rank": 7,
+                "dense_rank": 2
+            },
+            {
+                "score": 0.0,
+                "text": "Registered students and employees may use the library. Visitors must sign the register and present approved\nidentification.",
+                "section": "1. Library Access",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.030776515151515152,
+                "bm25_rank": 6,
+                "dense_rank": 4
+            },
+            {
+                "score": 0.0,
+                "text": "If a request misses its response target, the student may ask the department coordinator to review it. Appeals\nshould be submitted within five working days.\nService records must be stored only in approved systems. Staff should collect only the information needed to\nresolve a request.\nSample document for PDF ingestion practice Page 1",
+                "section": "3. Escalation and Privacy",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.03055037313432836,
+                "bm25_rank": 4,
+                "dense_rank": 7
+            },
+            {
+                "score": 0.0,
+                "text": "Loans may be renewed through the portal or circulation desk unless another user has reserved the item or the\naccount has a restriction. Reserved items are held for two working days.",
+                "section": "3. Renewal and Reservation",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.029857397504456328,
+                "bm25_rank": 8,
+                "dense_rank": 6
+            },
+            {
+                "score": 0.0,
+                "text": "Before changing account details or releasing a confidential record, staff must verify identity using an approved\ncampus card or authenticated student portal.\nEmail requests for non-sensitive services must come from the registered institutional email address.\nMethod Acceptable use Additional check\nCampus identity card In-person requests Match photo and student number\nStudent portal Online requests Authenticated session\nInstitution email Routine enquiries Confirm sender address",
+                "section": "2. Identity Verification",
+                "source": "manual1_student_services_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.029386529386529386,
+                "bm25_rank": 3,
+                "dense_rank": 14
+            },
+            {
+                "score": 0.0,
+                "text": "Users should return items by the due date. Lost or damaged items must be reported promptly to the circulation\ndesk.\nIssue Required action Report to\nOverdue item Return or contact staff Circulation desk\nLost item Submit lost-item declaration Library administration\nDamaged item Present item for inspection Circulation desk",
+                "section": "4. Overdue and Damaged Items",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.028985507246376812,
+                "bm25_rank": 9,
+                "dense_rank": 9
+            },
+            {
+                "score": 0.0,
+                "text": "Hostel Safety and Maintenance Policy\nVersion 1.3 | Effective 1 March 2026 | Residential Services",
+                "section": "Introduction",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.028790389395194696,
+                "bm25_rank": 11,
+                "dense_rank": 8
+            },
+            {
+                "score": 0.0,
+                "text": "Users must keep noise low in quiet zones, use food only in designated areas, and leave shared study spaces\nclean.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Quiet Study",
+                "source": "manual2_library_operations_manual.pdf",
+                "page": 1,
+                "rrf_score": 0.02817460317460317,
+                "bm25_rank": 10,
+                "dense_rank": 12
+            },
+            {
+                "score": 0.0,
+                "text": "Residents must follow posted safety instructions, keep shared areas clear, and report unsafe conditions promptly.\nEmergencies must be reported immediately to hostel staff or local emergency services.",
+                "section": "1. Resident Responsibilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02797339593114241,
+                "bm25_rank": 12,
+                "dense_rank": 11
+            },
+            {
+                "score": 0.0,
+                "text": "Visitors must register at the hostel entrance and comply with visiting hours. Residents must not share keys or\naccess cards. Lost keys must be reported promptly.\nSituation Resident action Staff action\nVisitor entry Provide details and meet guest Record entry and exit\nLost key Notify hostel office Review access and arrange replacement",
+                "section": "4. Visitors and Access",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02761904761904762,
+                "bm25_rank": 15,
+                "dense_rank": 10
+            },
+            {
+                "score": 0.0,
+                "text": "A request should identify the room or facility, describe the issue, state when it began, and indicate whether there is\nan immediate safety concern. Staff record the priority and action taken.\nPriority Example Initial response target\nEmergency Smoke, exposed wiring, major leak Immediately\nHigh Broken door lock, no running water Within 4 hours\nNormal Minor plumbing issue Within 2 working days\nLow Cosmetic paint damage Within 5 working days",
+                "section": "2. Maintenance Requests",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.027031963470319637,
+                "bm25_rank": 13,
+                "dense_rank": 15
+            },
+            {
+                "score": 0.0,
+                "text": "Leave kitchens, washrooms, laundry rooms, and common rooms clean after use. Place waste in labelled bins and\nfollow posted appliance rules.\nSample document for PDF ingestion practice Page 1",
+                "section": "5. Shared Facilities",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.026856524873828405,
+                "bm25_rank": 16,
+                "dense_rank": 13
+            },
+            {
+                "score": 0.0,
+                "text": "Keep corridors, stairways, and fire exits clear. When an alarm sounds, leave by the nearest safe exit and proceed\nto the assembly point. Do not use lifts during a fire evacuation.",
+                "section": "3. Fire and Evacuation",
+                "source": "manual3_hostel_safety_and_maintenance_policy.pdf",
+                "page": 1,
+                "rrf_score": 0.02667140825035562,
+                "bm25_rank": 14,
+                "dense_rank": 16
+            }
+        ]
+    }
+]

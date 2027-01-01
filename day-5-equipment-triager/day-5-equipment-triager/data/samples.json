@@ -1,0 +1,203 @@
+
+[
+  {
+    "id": 1,
+    "complaint": "The air conditioner in the waiting room is making a strange noise.",
+    "expected": {
+      "equipment": "Air Conditioner",
+      "urgency": "Low",
+      "hospital": "Unknown",
+      "next_action": "Schedule a maintenance inspection."
+    }
+  },
+  {
+    "id": 2,
+    "complaint": "The ventilator in ICU has stopped working while a patient is using it.",
+    "expected": {
+      "equipment": "Ventilator",
+      "urgency": "Critical",
+      "hospital": "Unknown",
+      "next_action": "Arrange backup ventilation immediately and alert the biomedical team."
+    }
+  },
+  {
+    "id": 3,
+    "complaint": "The MRI scanner at City Care Hospital is showing an error and cannot complete scans.",
+    "expected": {
+      "equipment": "MRI Scanner",
+      "urgency": "High",
+      "hospital": "City Care Hospital",
+      "next_action": "Arrange an urgent technical inspection and repair."
+    }
+  },
+  {
+    "id": 4,
+    "complaint": "The printer in the administration office is out of paper.",
+    "expected": {
+      "equipment": "Printer",
+      "urgency": "Low",
+      "hospital": "Unknown",
+      "next_action": "Refill the printer paper."
+    }
+  },
+  {
+    "id": 5,
+    "complaint": "The oxygen supply monitor at Sunrise Hospital is displaying incorrect readings.",
+    "expected": {
+      "equipment": "Oxygen Supply Monitor",
+      "urgency": "High",
+      "hospital": "Sunrise Hospital",
+      "next_action": "Verify oxygen levels using a backup monitor and arrange urgent inspection."
+    }
+  },
+  {
+    "id": 6,
+    "complaint": "The ECG machine battery is low but the machine is still functioning.",
+    "expected": {
+      "equipment": "ECG Machine",
+      "urgency": "Medium",
+      "hospital": "Unknown",
+      "next_action": "Charge or replace the battery and check its condition."
+    }
+  },
+  {
+    "id": 7,
+    "complaint": "The defibrillator at Green Valley Hospital is not switching on.",
+    "expected": {
+      "equipment": "Defibrillator",
+      "urgency": "Critical",
+      "hospital": "Green Valley Hospital",
+      "next_action": "Provide a working backup defibrillator immediately and arrange urgent repair."
+    }
+  },
+  {
+    "id": 8,
+    "complaint": "One wheel of the patient wheelchair is loose.",
+    "expected": {
+      "equipment": "Wheelchair",
+      "urgency": "Medium",
+      "hospital": "Unknown",
+      "next_action": "Remove the wheelchair from use and arrange repair."
+    }
+  },
+  {
+    "id": 9,
+    "complaint": "The X-ray machine at Metro Hospital is completely out of service.",
+    "expected": {
+      "equipment": "X-ray Machine",
+      "urgency": "High",
+      "hospital": "Metro Hospital",
+      "next_action": "Arrange urgent technical inspection and repair."
+    }
+  },
+  {
+    "id": 10,
+    "complaint": "The thermometer display is slightly scratched but readings are visible.",
+    "expected": {
+      "equipment": "Thermometer",
+      "urgency": "Low",
+      "hospital": "Unknown",
+      "next_action": "Inspect the display and replace the thermometer if readability is affected."
+    }
+  },
+  {
+    "id": 11,
+    "complaint": "The anesthesia machine at City Hospital is malfunctioning during a scheduled surgery.",
+    "expected": {
+      "equipment": "Anesthesia Machine",
+      "urgency": "Critical",
+      "hospital": "City Hospital",
+      "next_action": "Alert the surgical team, arrange safe backup equipment, and call biomedical support immediately."
+    }
+  },
+  {
+    "id": 12,
+    "complaint": "The ultrasound machine takes a long time to start.",
+    "expected": {
+      "equipment": "Ultrasound Machine",
+      "urgency": "Medium",
+      "hospital": "Unknown",
+      "next_action": "Arrange a technical inspection to identify the startup delay."
+    }
+  },
+  {
+    "id": 13,
+    "complaint": "The infusion pump at Hope Hospital is delivering medication inconsistently.",
+    "expected": {
+      "equipment": "Infusion Pump",
+      "urgency": "Critical",
+      "hospital": "Hope Hospital",
+      "next_action": "Stop using the faulty pump, ensure safe alternative delivery, and alert clinical and biomedical teams immediately."
+    }
+  },
+  {
+    "id": 14,
+    "complaint": "The hospital elevator light is flickering.",
+    "expected": {
+      "equipment": "Elevator",
+      "urgency": "Low",
+      "hospital": "Unknown",
+      "next_action": "Schedule an electrical maintenance inspection."
+    }
+  },
+  {
+    "id": 15,
+    "complaint": "The dialysis machine at Riverdale Hospital has stopped during a treatment session.",
+    "expected": {
+      "equipment": "Dialysis Machine",
+      "urgency": "Critical",
+      "hospital": "Riverdale Hospital",
+      "next_action": "Follow the clinical emergency procedure, arrange safe backup treatment, and alert the biomedical team immediately."
+    }
+  },
+  {
+    "id": 16,
+    "complaint": "The pulse oximeter gives occasional error messages.",
+    "expected": {
+      "equipment": "Pulse Oximeter",
+      "urgency": "Medium",
+      "hospital": "Unknown",
+      "next_action": "Check the sensor and device, use a verified alternative, and arrange inspection."
+    }
+  },
+  {
+    "id": 17,
+    "complaint": "The sterilization autoclave at Central Hospital is not reaching the required temperature.",
+    "expected": {
+      "equipment": "Autoclave",
+      "urgency": "High",
+      "hospital": "Central Hospital",
+      "next_action": "Stop using the autoclave for sterilization and arrange urgent inspection and validation."
+    }
+  },
+  {
+    "id": 18,
+    "complaint": "The examination bed remote control is not responding.",
+    "expected": {
+      "equipment": "Examination Bed",
+      "urgency": "Medium",
+      "hospital": "Unknown",
+      "next_action": "Check the remote and power connection and arrange repair."
+    }
+  },
+  {
+    "id": 19,
+    "complaint": "The oxygen concentrator at Lakeside Hospital has stopped supplying oxygen to a patient.",
+    "expected": {
+      "equipment": "Oxygen Concentrator",
+      "urgency": "Critical",
+      "hospital": "Lakeside Hospital",
+      "next_action": "Arrange an immediate alternative oxygen supply and alert the clinical and biomedical teams."
+    }
+  },
+  {
+    "id": 20,
+    "complaint": "The laboratory centrifuge is vibrating more than usual.",
+    "expected": {
+      "equipment": "Centrifuge",
+      "urgency": "Medium",
+      "hospital": "Unknown",
+      "next_action": "Stop the centrifuge if unsafe and arrange a maintenance inspection."
+    }
+  }
+]
